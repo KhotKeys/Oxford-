@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Pawuoi | An Experience Carried from Oxford</title>
+  <meta name="description" content="A Mastercard Foundation Scholar's journey from ALU to Oxford University through Equitech Futures - sharing the fear, growth, and transformation.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="assets/images/union.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="ox-navbar" id="navbar">
+    <div class="ox-nav-container">
+      <div class="ox-nav-logo">
+        <div class="ox-logo-icon">
+          <img src="./assets/images/first day-pic.jpeg" alt="Gabriel's First Day" class="ox-nav-logo-image">
+        </div>
+        <div class="ox-logo-text">
+          <span class="ox-logo-main">GABRIEL</span>
+          <span class="ox-logo-sub">Oxford Experience</span>
+        </div>
+      </div>
+
+      <div class="ox-nav-menu" id="nav-menu">
+        <a href="#hero"              class="ox-nav-link active" data-section="hero"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="#story"             class="ox-nav-link" data-section="story"><i class="fas fa-book-open"></i><span>My Story</span></a>
+        <a href="#oxford-experience" class="ox-nav-link" data-section="oxford-experience"><i class="fas fa-university"></i><span>Oxford</span></a>
+        <a href="#moments"           class="ox-nav-link" data-section="moments"><i class="fas fa-heart"></i><span>Moments</span></a>
+        <a href="#gallery"           class="ox-nav-link" data-section="gallery"><i class="fas fa-images"></i><span>Gallery</span></a>
+        <a href="#showcase"          class="ox-nav-link" data-section="showcase"><i class="fas fa-camera"></i><span>Showcase</span></a>
+        <a href="#carry"             class="ox-nav-link" data-section="carry"><i class="fas fa-star"></i><span>What I Carry</span></a>
+      </div>
+
+      <div class="ox-nav-toggle" id="nav-toggle" aria-label="Toggle menu" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="ox-hero-section">
+    <div class="ox-hero-background"></div>
+
+    <div class="ox-hero-content">
+      <div class="hero-left">
+        <div class="ox-hero-badge">
+          <i class="fas fa-star"></i>
+          <span>EQUITECH FUTURES SCHOLARS '25</span>
+        </div>
+
+        <h1 class="ox-hero-title">
+          <span class="ox-title-line">In the Heart of</span>
+          <span class="ox-title-line ox-highlight">Oxford's Living Story</span>
+        </h1>
+
+        <p class="ox-hero-subtitle">
+          A Mastercard Foundation Scholar from ALU. An Equitech Futures Institute Scholar. A journey into Oxford. This is what I carry.
+        </p>
+
+        <div class="ox-hero-quote">
+          <div class="ox-quote-container">
+            <i class="fas fa-quote-left"></i>
+            <span class="ox-quote-text">The world is a book, and those who do not travel read only a page.</span>
+            <i class="fas fa-quote-right"></i>
+          </div>
+        </div>
+
+        <div class="ox-hero-stats">
+          <div class="ox-stat-item">
+            <div class="ox-stat-number" data-target="1">1</div>
+            <div class="ox-stat-label">South Sudanese</div>
+          </div>
+          <div class="ox-stat-item">
+            <div class="ox-stat-number" data-target="24">24</div>
+            <div class="ox-stat-label">Countries</div>
+          </div>
+          <div class="ox-stat-item">
+            <div class="ox-stat-number" data-target="17">17</div>
+            <div class="ox-stat-label">Scholars</div>
+          </div>
+        </div>
+
+        <div class="ox-hero-actions">
+          <button class="ox-btn ox-btn-primary" onclick="scrollToSection('story')">
+            <span>Explore the Experience</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+          <button class="ox-btn ox-btn-secondary" onclick="scrollToSection('showcase')">
+            <i class="fas fa-camera"></i>
+            <span>View Moments</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="ox-hero-visual">
+        <div class="ox-hero-image-container">
+          <img src="./assets/images/xxx.jpeg" alt="Gabriel with Oxford Scholars Cohort" class="ox-hero-image">
+          <div class="ox-hero-image-overlay">
+            <div class="ox-overlay-content">
+              <i class="fas fa-crown"></i>
+              <span>Equitech Futures Community</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ox-hero-gallery">
+          <div class="ox-hero-mini-image"><img src="./assets/images/Oxford-1997.jpeg" alt="Oxford Heritage"></div>
+          <div class="ox-hero-mini-image"><img src="./assets/images/Rhodes-house.jpeg" alt="Rhodes House"></div>
+          <div class="ox-hero-mini-image"><img src="./assets/images/historic-wall.jpeg" alt="Historic Oxford"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ox-scroll-indicator">
+      <div class="ox-scroll-arrow"></div>
+      <span>Scroll to explore my Oxford journey</span>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section id="story" class="ox-story-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-user"></i><span>Behind the Name</span></div>
+        <h2 class="ox-section-title">ALU Student | Navigator | Scholar | Changemaker</h2>
+        <p class="ox-section-description">I am a Mastercard Foundation Scholar at the African Leadership University — a student, a Navigator, a South Sudanese youth shaped by a journey bigger than myself.</p>
+      </div>
+
+      <div class="ox-story-grid">
+        <div class="ox-story-card">
+          <div class="ox-card-icon">
+            <img src="./assets/images/first day-pic.jpeg" alt="Gabriel's Journey" class="ox-card-icon-image">
+          </div>
+          <h3>Mastercard Foundation Scholar '23</h3>
+          <p>At ALU, I found my voice and my mission. Every student is given space to adhere to a mission and do something about it. "Do Hard Things" - ALU's motto fueled our commitment to solving the world's biggest challenges.</p>
+        </div>
+        <div class="ox-story-card">
+          <div class="ox-card-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Equitech Futures Scholar '25</h3>
+          <p>Through Equitech Futures, I stepped into Oxford University, through the historic arches of Queen's College and the innovative halls of Reuben College. It was everything. Inspiring, overwhelming, real.</p>
+        </div>
+        <div class="ox-story-card">
+          <div class="ox-card-icon"><i class="fas fa-globe"></i></div>
+          <h3>South Sudanese</h3>
+          <p>With South Sudan in my veins, I carry a flame—using technology to rewrite stories and awaken strength across the continent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Oxford Experience Section -->
+  <section id="oxford-experience" class="ox-oxford-experience-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-university"></i><span>OXFORD IMMERSION</span></div>
+        <h2 class="ox-section-title">Two Historic Colleges, One Transformative Experience</h2>
+        <p class="ox-section-description">From Queen's College's medieval charm to Reuben's modern innovation - discovering Oxford through both tradition and progress.</p>
+      </div>
+
+      <div class="ox-oxford-grid">
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/Rhodes-house.jpeg" alt="Rhodes House Oxford"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-crown"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Rhodes House Legacy</h3><p>For 95 years, Rhodes House has welcomed scholars from around the world. Recently transformed for the 21st century, it remains home to the Rhodes Trust, which has awarded the Rhodes Scholarships for over 120 years.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">120+</span><span class="ox-stat-text">Years of Scholarship</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/historic-wall.jpeg" alt="Historic Oxford Architecture"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-building"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Ancient Wisdom</h3><p>Every stone tells a story of academic pursuit, intellectual courage, and the timeless quest for knowledge.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">900+</span><span class="ox-stat-text">Years of History</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/lil2025.jpeg" alt="Oxford 2025"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-building"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Timeless Wisdom</h3><p>Every corner whispers tales of scholars past, fearless inquiry, and a relentless pursuit of knowledge. The heart of the Oxford experience.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">900+</span><span class="ox-stat-text">Years of Legacy</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/Change.jpeg" alt="Equitech Futures Cohort"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-microphone"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Equitech Futures Scholars Cohort</h3><p>A home for bold thinkers, challenging the boundaries of possibility.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">17</span><span class="ox-stat-text">Global Scholars</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/union.jpeg" alt="Oxford Union"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-microphone"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Voices of Change</h3><p>Where young voices rise, crafting futures by sparring with the world's greatest minds.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">17</span><span class="ox-stat-text">Global Scholars</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/leila-bo.jpeg" alt="Oxford Debates"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-comments"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Oxford Debates</h3><p>In the halls of discourse, I learned that ideas grow stronger when challenged, and truth emerges from thoughtful exchange.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">Debate</span><span class="ox-stat-text">Excellence</span></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Oxford Learning Section -->
+  <section id="oxford-learning" class="ox-oxford-experience-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-brain"></i><span>OXFORD LEARNING</span></div>
+        <h2 class="ox-section-title">My take-away from Four Innovation Pillars</h2>
+        <p class="ox-section-description">Through inspiring mentors and transformative sessions, we discovered the power of technology, entrepreneurship, community innovation, and authentic leadership.</p>
+      </div>
+
+      <div class="ox-oxford-grid">
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/Tech.jpeg" alt="Technology for Social Impact"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-robot"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Technology for Social Impact</h3><p>With Abhilash, we explored how artificial intelligence can be harnessed to solve real-world problems and create meaningful change in communities worldwide.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">Tech</span><span class="ox-stat-text">Social Innovation</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/Leadership.jpeg" alt="Entrepreneurship"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-lightbulb"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Entrepreneurship</h3><p>Linda Shinning guided us through the entrepreneurial mindset, teaching us to identify opportunities and build sustainable solutions that create lasting impact.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">Innovation</span><span class="ox-stat-text">Impact Creation</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/collabration.jpeg" alt="Community Innovation"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-users"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Community for Innovation</h3><p>We discovered the power of collaborative thinking and how diverse communities can drive breakthrough innovations that benefit society.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">Community</span><span class="ox-stat-text">Collaboration</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/Communication.jpeg" alt="Leadership"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-crown"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Leadership</h3><p>Thomas taught us that true leadership is about authentic service, empowering others, and creating positive change that extends far beyond ourselves.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">Leadership</span><span class="ox-stat-text">Authentic Service</span></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gratitude Section -->
+  <section id="gratitude" class="ox-oxford-experience-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-heart"></i><span>GRATITUDE & APPRECIATION</span></div>
+        <h2 class="ox-section-title">Dream-Making Partners</h2>
+        <p class="ox-section-description">My deepest appreciation to the visionary organizations whose commitment to education and leadership development opened the doors to Oxford.</p>
+      </div>
+
+      <div class="ox-oxford-grid">
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/ALU.jpg" alt="African Leadership University"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><img src="./assets/images/day-pic.jpeg" alt="Gabriel" class="ox-overlay-icon-image"></div></div></div>
+          <div class="ox-oxford-content"><h3>African Leadership University</h3><p>Where my journey began. ALU shaped me into a leader committed to solving Africa's biggest challenges through innovation, courage, and authentic leadership.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">ALU</span><span class="ox-stat-text">Foundation</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="assets/images/Foundation.png" alt="McCall MacBain Foundation"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-handshake"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>McCall MacBain Foundation</h3><p>Thank you for believing in the power of global scholarship and creating pathways for emerging leaders to make meaningful impact worldwide.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">Global</span><span class="ox-stat-text">Impact</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/Futures.png" alt="Equitech Futures"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-rocket"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Equitech Futures</h3><p>The bridge to Oxford. Through Equitech Futures, 17 scholars from across the globe were given the opportunity to learn, grow, and dream at one of the world's most prestigious universities.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">17</span><span class="ox-stat-text">Scholars</span></div></div></div>
+        </div>
+        <div class="ox-oxford-card">
+          <div class="ox-oxford-image"><img src="./assets/images/logo.jpg" alt="Rhodes Trust"><div class="ox-oxford-overlay"><div class="ox-overlay-icon"><i class="fas fa-university"></i></div></div></div>
+          <div class="ox-oxford-content"><h3>Rhodes Trust</h3><p>Thank you for providing the sacred space of Rhodes House to network with professionals during the Code Bias launch on July 12th and the memorable dinner organized by the Equitech Futures team.</p><div class="ox-oxford-stats"><div class="ox-stat"><span class="ox-stat-num">Rhodes</span><span class="ox-stat-text">Legacy</span></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Moments Section -->
+  <section id="moments" class="ox-moments-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-heart"></i><span>MOMENTS THAT SHAPED ME</span></div>
+        <h2 class="ox-section-title">The Fear, The Growth, The Transformation</h2>
+        <p class="ox-section-description">This site isn't about showing how perfect my journey was. It's about sharing what I felt, what I learned, and what I now carry.</p>
+      </div>
+
+      <div class="ox-moments-timeline">
+        <div class="ox-timeline-item">
+          <div class="ox-timeline-marker"><i class="fas fa-university"></i></div>
+          <div class="ox-timeline-content">
+            <div class="ox-timeline-image"><img src="./assets/images/last-min.jpeg" alt="First step into Oxford"></div>
+            <div class="ox-timeline-text-block">
+            <h3>First Step into Oxford</h3>
+            <p>Through the historic arches of Queen's College and the innovative halls of Reuben College. It was everything. Inspiring, overwhelming, real.</p>
+            <div class="ox-timeline-meta"><span class="ox-time">July 2025</span><span class="ox-location">Oxford University</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ox-timeline-item">
+          <div class="ox-timeline-marker"><i class="fas fa-users"></i></div>
+          <div class="ox-timeline-content">
+            <div class="ox-timeline-image"><img src="./assets/images/collabration.jpeg" alt="Reuben collaboration"></div>
+            <div class="ox-timeline-text-block">
+            <h3>Reuben: Collaboration and Systems</h3>
+            <p>Oxford's newest college, where innovation meets tradition. I had access to state-of-the-art facilities and collaborative learning spaces that foster creativity.</p>
+            <div class="ox-timeline-meta"><span class="ox-time">Innovation Hub</span><span class="ox-location">Reuben College</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ox-timeline-item">
+          <div class="ox-timeline-marker"><i class="fas fa-book"></i></div>
+          <div class="ox-timeline-content">
+            <div class="ox-timeline-image"><img src="./assets/images/Leadership.jpeg" alt="Queen's reflection"></div>
+            <div class="ox-timeline-text-block">
+            <h3>Queen's: Depth and Reflection</h3>
+            <p>Founded in 1341, Queen's College was my home away from home. The historic architecture and beautiful gardens created an inspiring environment for reflection.</p>
+            <div class="ox-timeline-meta"><span class="ox-time">Historic Setting</span><span class="ox-location">Queen's College</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ox-timeline-item">
+          <div class="ox-timeline-marker"><i class="fas fa-pen"></i></div>
+          <div class="ox-timeline-content">
+            <div class="ox-timeline-image"><img src="./assets/images/bridge.jpeg" alt="London Tour"></div>
+            <div class="ox-timeline-text-block">
+            <h3>The London Tour: Wonder and Discovery</h3>
+            <p>I remember stepping into London for the first time. The streets hummed with history. I was wide-eyed, unsure if I belonged in a city like this. But I walked on—through the landmarks, the hidden alleys—because I knew every step held a story worth living.</p>
+            <div class="ox-timeline-meta"><span class="ox-time">The Moment</span><span class="ox-location">Google-Map Direction</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ox-timeline-item">
+          <div class="ox-timeline-marker"><i class="fas fa-users"></i></div>
+          <div class="ox-timeline-content">
+            <div class="ox-timeline-image"><img src="assets/images/connection.jpeg" alt="Global connections"></div>
+            <div class="ox-timeline-text-block">
+            <h3>Global Connections: Beyond Borders</h3>
+            <p>Meeting 17 scholars from across the globe, each carrying their own dreams and stories. Together, we formed a community that transcends geographical boundaries and cultural differences.</p>
+            <div class="ox-timeline-meta"><span class="ox-time">Ongoing</span><span class="ox-location">Global Network</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="ox-gallery-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-images"></i><span>WHAT I SAW, FELT</span></div>
+        <h2 class="ox-section-title">Visual Memories with Personal Stories</h2>
+        <p class="ox-section-description">Each photo includes a personal memory - moments of fear, growth, and transformation that shaped my Oxford experience.</p>
+      </div>
+
+      <div class="ox-gallery-grid">
+        <div class="ox-gallery-item large"><div class="ox-gallery-image"><img src="./assets/images/Cohort-Oxford.jpeg" alt="Oxford Cohort"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Oxford Cohort - Global Unity</h3><p>"17 scholars from 24 countries, united by a shared vision for change."</p></div></div></div></div>
+        <div class="ox-gallery-item"><div class="ox-gallery-image"><img src="./assets/images/historic-wall.jpeg" alt="Historic Oxford Architecture"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Historic Foundations</h3><p>"Walking through centuries of academic excellence."</p></div></div></div></div>
+        <div class="ox-gallery-item"><div class="ox-gallery-image"><img src="./assets/images/Rhodes-house.jpeg" alt="Rhodes House Oxford"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Rhodes House</h3><p>"Where scholarship meets legacy and dreams take flight."</p></div></div></div></div>
+        <div class="ox-gallery-item"><div class="ox-gallery-image"><img src="./assets/images/Tech.jpeg" alt="Technology and Innovation"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Technology & Innovation</h3><p>"Building bridges between traditional education and digital futures."</p></div></div></div></div>
+        <div class="ox-gallery-item"><div class="ox-gallery-image"><img src="./assets/images/diversity.jpeg" alt="Celebrating Diversity"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Celebrating Diversity</h3><p>"Every background tells a story worth sharing."</p></div></div></div></div>
+        <div class="ox-gallery-item"><div class="ox-gallery-image"><img src="./assets/images/experience.jpeg" alt="Transformative Experience"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Transformative Experience</h3><p>"Every moment shaped who I am becoming."</p></div></div></div></div>
+        <div class="ox-gallery-item"><div class="ox-gallery-image"><img src="./assets/images/curiosity.jpeg" alt="Intellectual Curiosity"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Intellectual Curiosity</h3><p>"Questions that challenge and inspire growth."</p></div></div></div></div>
+        <div class="ox-gallery-item"><div class="ox-gallery-image"><img src="./assets/images/friends.jpeg" alt="Lifelong Connections"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>Lifelong Connections</h3><p>"Friendships forged in the pursuit of excellence."</p></div></div></div></div>
+        <div class="ox-gallery-item large"><div class="ox-gallery-image"><img src="./assets/images/heart-rhodes.jpeg" alt="Heart of Rhodes Scholarship"><div class="ox-gallery-overlay"><div class="ox-overlay-content"><h3>The Heart of Rhodes House</h3><p>"Where dreams meet opportunity and futures are forged."</p></div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase Section -->
+  <section id="showcase" class="ox-showcase-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-camera"></i><span>CAPTURED MOMENTS</span></div>
+        <h2 class="ox-section-title">Behind the Scenes of Transformation</h2>
+        <p class="ox-section-description">The unguarded moments, casual conversations, and authentic experiences that shaped my Oxford journey.</p>
+      </div>
+
+      <div class="ox-showcase-mosaic">
+        <div class="ox-mosaic-item ox-mosaic-large"><img src="./assets/images/leila-paulo.jpeg" alt="Networking"><div class="ox-mosaic-overlay"><h4>Global Connections</h4><p>Building networks that span continents</p></div></div>
+        <div class="ox-mosaic-item"><img src="./assets/images/basketball.jpeg" alt="Sports"><div class="ox-mosaic-overlay"><h4>Balance & Recreation</h4><p>Our days were filled with sports and recreation</p></div></div>
+        <div class="ox-mosaic-item"><img src="./assets/images/mooboo.jpeg" alt="Bubble tea"><div class="ox-mosaic-overlay"><h4>Bubble Tea Experiences</h4><p>Embracing new experiences, one cup at a time</p></div></div>
+        <div class="ox-mosaic-item ox-mosaic-tall"><img src="./assets/images/back-yard.jpeg" alt="Reflection"><div class="ox-mosaic-overlay"><h4>Moments of Reflection</h4><p>Finding peace in Oxford's gardens</p></div></div>
+        <div class="ox-mosaic-item"><img src="./assets/images/mode.jpeg" alt="Personal Style"><div class="ox-mosaic-overlay"><h4>Personal Expression</h4><p>Confidence in authenticity</p></div></div>
+        <div class="ox-mosaic-item"><img src="./assets/images/hmm.jpeg" alt="Contemplation"><div class="ox-mosaic-overlay"><h4>Deep Thinking</h4><p>Processing profound experiences</p></div></div>
+        <div class="ox-mosaic-item ox-mosaic-wide"><img src="./assets/images/Gap.jpeg" alt="Casual Moments"><div class="ox-mosaic-overlay"><h4>Everyday Moments</h4><p>The beauty of authentic living</p></div></div>
+        <div class="ox-mosaic-item"><img src="./assets/images/luke-bo.jpeg" alt="Friendship"><div class="ox-mosaic-overlay"><h4>Friendship Growth</h4><p>Learning from inspiring individuals</p></div></div>
+        <div class="ox-mosaic-item"><img src="./assets/images/final-touches.jpeg" alt="Achievement"><div class="ox-mosaic-overlay"><h4>Final Touches</h4><p>Perfecting the craft of growth</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What I Carry Section -->
+  <section id="carry" class="ox-carry-section">
+    <div class="ox-section-container">
+      <div class="ox-section-header">
+        <div class="ox-section-badge"><i class="fas fa-star"></i><span>WHAT I CARRY NOW</span></div>
+        <h2 class="ox-section-title">From Oxford. To ALU. From Every Brave Moment.</h2>
+        <p class="ox-section-description">Confidence through fear. Tools for social impact and storytelling. New understanding of self. Future ambitions for community and world.</p>
+      </div>
+
+      <div class="ox-carry-grid">
+        <div class="ox-carry-card">
+          <div class="ox-carry-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Confidence Through Fear</h3>
+          <p>I was scared. I thought I'd embarrass myself. But I wrote it. And it changed me. Now I carry the confidence that comes from facing fear head-on.</p>
+        </div>
+        <div class="ox-carry-card">
+          <div class="ox-carry-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools for Social Impact</h3>
+          <p>From technology and leadership to storytelling, Equitech Futures taught me I now have the tools to create real change in my community and beyond.</p>
+        </div>
+        <div class="ox-carry-card">
+          <div class="ox-carry-icon"><i class="fas fa-eye"></i></div>
+          <h3>New Understanding of Self</h3>
+          <p>Oxford taught me that my voice matters, that my story is worth telling, and that I belong in spaces of excellence and innovation.</p>
+        </div>
+        <div class="ox-carry-card">
+          <div class="ox-carry-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Future Ambitions</h3>
+          <p>I carry the ambition to transform education in Africa, to bridge digital divides, and to empower the next generation of South Sudanese leaders.</p>
+        </div>
+      </div>
+
+      <div class="ox-carry-cta">
+        <h3>Join Me on This Journey</h3>
+        <p>From every shaking hand and every brave moment, I've learned that dreams become reality when we commit to solving the world's biggest challenges.</p>
+        <div class="ox-social-links">
+          <a href="https://www.linkedin.com/in/gabriel-pawuoi-21314a280" class="ox-social-link" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/gabrielpawuoi" class="ox-social-link" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+          <a href="https://gpawuoi.vercel.app/" class="ox-social-link" target="_blank" rel="noopener"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey Depths Section -->
+  <section id="journey-depths" class="ox-journey-depths-section">
+    <div class="ox-heaven-hell-container">
+
+      <div class="ox-heaven-side">
+        <div class="ox-heaven-content">
+          <div class="ox-section-header">
+            <div class="ox-section-badge ox-heaven-badge"><i class="fas fa-images"></i><span>MOMENTS OF CONNECTION</span></div>
+            <h2 class="ox-section-title ox-heaven-title">Where Oxford Opened Up</h2>
+            <p class="ox-section-description">The conversations, the places, and the people who made this experience feel real — and reminded me why I came.</p>
+          </div>
+          <div class="ox-heaven-gallery">
+            <div class="ox-heaven-item"><div class="ox-heaven-image-container"><img src="./assets/images/EFI-25.jpeg" alt="EFI 2025" class="ox-heaven-image"><div class="ox-heaven-overlay"><div class="ox-heaven-content-overlay"><h4>The Cohort Begins</h4><p>17 scholars, one shared purpose</p></div></div></div></div>
+            <div class="ox-heaven-item"><div class="ox-heaven-image-container"><img src="./assets/images/flag-UK.jpeg" alt="UK Flag" class="ox-heaven-image"><div class="ox-heaven-overlay"><div class="ox-heaven-content-overlay"><h4>Arriving in the UK</h4><p>A long way from home, but exactly where I needed to be</p></div></div></div></div>
+            <div class="ox-heaven-item"><div class="ox-heaven-image-container"><img src="./assets/images/Westminster.jpeg" alt="Westminster" class="ox-heaven-image"><div class="ox-heaven-overlay"><div class="ox-heaven-content-overlay"><h4>Westminster</h4><p>History you can feel beneath your feet</p></div></div></div></div>
+            <div class="ox-heaven-item"><div class="ox-heaven-image-container"><img src="assets/images/college.jpeg" alt="College Dinner" class="ox-heaven-image"><div class="ox-heaven-overlay"><div class="ox-heaven-content-overlay"><h4>Dinner at Queen's College</h4><p>Candlelight, old stone walls, and real conversation</p></div></div></div></div>
+            <div class="ox-heaven-item"><div class="ox-heaven-image-container"><img src="./assets/images/visiting-shotover.jpeg" alt="Shotover" class="ox-heaven-image"><div class="ox-heaven-overlay"><div class="ox-heaven-content-overlay"><h4>Shotover Country Park</h4><p>Breathing space between the intensity</p></div></div></div></div>
+            <div class="ox-heaven-item"><div class="ox-heaven-image-container"><img src="assets/images/Ars.jpeg" alt="Alumni" class="ox-heaven-image"><div class="ox-heaven-overlay"><div class="ox-heaven-content-overlay"><h4>Learning from Alumni</h4><p>Voices that had walked this path before us</p></div></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ox-heaven-hell-divider">
+        <div class="ox-divider-line"></div>
+        <div class="ox-divider-icon"><i class="fas fa-infinity"></i></div>
+        <div class="ox-divider-line"></div>
+      </div>
+
+      <div class="ox-hell-side">
+        <div class="ox-hell-content">
+          <div class="ox-section-header">
+            <div class="ox-section-badge ox-hell-badge"><i class="fas fa-pen"></i><span>MOMENTS OF GROWTH</span></div>
+            <h2 class="ox-section-title ox-hell-title">Where I Was Tested</h2>
+            <p class="ox-section-description">The sessions that pushed me, the moments I sat with discomfort, and the days I learned more about myself than I expected.</p>
+          </div>
+          <div class="ox-hell-gallery">
+            <div class="ox-hell-item"><div class="ox-hell-image-container"><img src="./assets/images/moves.jpeg" alt="Strategic Moves" class="ox-hell-image"><div class="ox-hell-overlay"><div class="ox-hell-content-overlay"><h4>Thinking Strategically</h4><p>Every idea challenged, every assumption tested</p></div></div></div></div>
+            <div class="ox-hell-item"><div class="ox-hell-image-container"><img src="./assets/images/evening-show.jpeg" alt="Evening Performance" class="ox-hell-image"><div class="ox-hell-overlay"><div class="ox-hell-content-overlay"><h4>Performing in the Evening</h4><p>Showing up even when the nerves were loud</p></div></div></div></div>
+            <div class="ox-hell-item"><div class="ox-hell-image-container"><img src="./assets/images/navigation.jpeg" alt="Navigation" class="ox-hell-image"><div class="ox-hell-overlay"><div class="ox-hell-content-overlay"><h4>Finding My Way</h4><p>Getting lost — and learning to trust the process</p></div></div></div></div>
+            <div class="ox-hell-item"><div class="ox-hell-image-container"><img src="./assets/images/focus.jpeg" alt="Focus" class="ox-hell-image"><div class="ox-hell-overlay"><div class="ox-hell-content-overlay"><h4>Deep Focus</h4><p>The hours spent sitting with difficult questions</p></div></div></div></div>
+            <div class="ox-hell-item"><div class="ox-hell-image-container"><img src="./assets/images/city-library.jpeg" alt="Library" class="ox-hell-image"><div class="ox-hell-overlay"><div class="ox-hell-content-overlay"><h4>Late in the Library</h4><p>Quiet work when the city went to sleep</p></div></div></div></div>
+            <div class="ox-hell-item"><div class="ox-hell-image-container"><img src="./assets/images/first day-pic.jpeg" alt="First Day" class="ox-hell-image"><div class="ox-hell-overlay"><div class="ox-hell-content-overlay"><h4>The First Day</h4><p>Uncertain, a little afraid, and fully present</p></div></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ox-journey-conclusion">
+      <div class="ox-conclusion-content">
+        <div class="ox-conclusion-icon-simple">
+          <i class="fas fa-map-marker-alt"></i>
+        </div>
+        <h3 class="ox-main-title">What Oxford Left With Me</h3>
+        <p class="ox-transformation-text">
+          I did not come to Oxford to prove anything. I came curious, a little uncertain, carrying questions about where I belong and what I am capable of.<br><br>
+          What I found was a week that quietly shifted something in me — not through grand declarations, but through the texture of real experience. Sitting in rooms where ideas were taken seriously. Meeting people who were building things that mattered. Walking through places that had seen centuries of learning, and feeling that this too was part of my story now.<br><br>
+          I leave with more questions than I arrived with. I think that is the point. And I carry those questions with care — back to ALU, back to South Sudan, back to the work that still needs doing.
+        </p>
+        <div class="ox-memory-markers">
+          <div class="ox-marker"><div class="ox-marker-icon"><i class="fas fa-compass"></i></div><span class="ox-marker-text">Curiosity</span></div>
+          <div class="ox-marker"><div class="ox-marker-icon"><i class="fas fa-seedling"></i></div><span class="ox-marker-text">Growth</span></div>
+          <div class="ox-marker"><div class="ox-marker-icon"><i class="fas fa-hands-holding-heart"></i></div><span class="ox-marker-text">Responsibility</span></div>
+        </div>
+        <button class="ox-btn ox-btn-primary" onclick="scrollToSection('hero')">
+          <span>Back to the beginning</span><i class="fas fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="ox-footer">
+    <div class="ox-footer-container">
+
+      <div class="ox-footer-brand-row">
+        <div class="ox-footer-logo">
+          <div class="ox-logo-icon">
+            <img src="./assets/images/first day-pic.jpeg" alt="Gabriel" class="ox-footer-logo-image">
+          </div>
+          <div class="ox-logo-text">
+            <span class="ox-logo-main">GABRIEL PAWUOI</span>
+            <span class="ox-logo-sub">Equitech Futures Scholar '25 &nbsp;·&nbsp; Oxford 2025</span>
+          </div>
+        </div>
+        <div class="ox-footer-social">
+          <a href="https://www.linkedin.com/in/gabriel-pawuoi-21314a280" target="_blank" rel="noopener" class="ox-footer-social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/gabrielpawuoi" target="_blank" rel="noopener" class="ox-footer-social-link"><i class="fab fa-instagram"></i></a>
+          <a href="https://gpawuoi.vercel.app/" target="_blank" rel="noopener" class="ox-footer-social-link"><i class="fas fa-globe"></i></a>
+        </div>
+      </div>
+
+      
+      <div class="ox-footer-bottom">
+        <p>&copy; 2025 Gabriel Pawuoi &nbsp;·&nbsp; African Leadership University &nbsp;·&nbsp; Mastercard Foundation Scholar &nbsp;·&nbsp; Equitech Futures Oxford Program</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <button class="ox-back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>
